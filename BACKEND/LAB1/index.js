@@ -6,3 +6,5 @@ myEmmiter.on("greet",()=>{
 myEmmiter.on("exit",()=>{
     console.log("class ended");
 })
+myEmmiter.emit("greet",'');
+myEmmiter.emit("exit",'');
